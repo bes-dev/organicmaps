@@ -96,11 +96,17 @@ GenerateAndroidLocalesConfig
 
 # Generate Android strings
 GenerateStringResource "strings.txt" android/app/src/main/res android android-app ""
+GenerateStringResource "strings.txt" android/app/src/garmin/res android android-garmin "garmin_strings.xml"
 GenerateStringResource "strings.txt" android/sdk/src/main/res android android-sdk ""
 GenerateStringResource "strings.txt" android/libs/car/src/main/res android android-libs-car ""
 GenerateStringResource "strings.txt" android/libs/downloader/src/main/res android android-libs-downloader ""
 GenerateStringResource "strings.txt" android/libs/routing/src/main/res android android-libs-routing ""
 GenerateStringResource "strings.txt" android/wear/src/main/res android android-wear "wear_strings.xml"
+
+# Keep the optional companion in a single English string table.
+python3 "$OMIM_PATH/tools/python/twine/python_twine/twine_cli.py" generate-localization-file \
+  "$OMIM_PATH/data/strings/strings.txt" "$OMIM_PATH/iphone/Maps/LocalizedStrings/Garmin.strings" \
+  -f apple --tags apple-garmin -l en
 
 # Generate iPhone strings
 GenerateStringResource "strings.txt" iphone/Maps/LocalizedStrings apple apple-maps ""

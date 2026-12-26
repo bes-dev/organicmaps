@@ -47396,3 +47396,593 @@ uk = У цьому напрямку треку більше немає. Вибе
 vi = Không còn hành trình theo hướng này. Hãy chọn điểm khác.
 zh-Hans = 此方向上已没有剩余轨迹。请选择其他点。
 zh-Hant = 此方向上已無剩餘軌跡。請選擇其他點。
+
+[garmin_title]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Garmin
+
+[garmin_connect]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Select one watch in Garmin Connect.
+
+[garmin_choose]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Choose watch
+
+[garmin_select_one]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Choose only one watch and try again.
+
+[garmin_ready]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Connected
+
+[garmin_sending]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Sending route and map…
+
+[garmin_sent]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Route sent
+
+[garmin_offline]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Watch disconnected
+
+[garmin_retry]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Open Organic Maps on the watch and send the route again.
+
+[garmin_resend]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Send current route
+
+[garmin_disconnect]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = Disconnect watch
+
+[garmin_help]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin,android-garmin
+en = After you select a watch, Organic Maps automatically sends each new route. During navigation it also sends your position and directions. Open Organic Maps on the watch before building a route. Hold UP or touch and hold the guidance screen to open Settings and select Watch GPS. Disconnecting stops sharing and leaves the last route on the watch.
+
+[NSBluetoothAlwaysUsageDescription]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin
+en = Send routes and navigation guidance to your Garmin watch.
+
+[NSBluetoothPeripheralUsageDescription]
+comment = Garmin watch navigation settings on the phone.
+tags = apple-garmin
+en = Send routes and navigation guidance to your Garmin watch.
+
+[garmin_pair]
+comment = Confirm sharing navigation with the selected Garmin watch.
+tags = apple-garmin,android-garmin
+en = Connect watch
+
+[garmin_sending_route]
+comment = Status during Garmin route transfer without map data.
+tags = apple-garmin,android-garmin
+en = Sending route…
+
+[garmin_detail]
+comment = Optional offline map transfer for Garmin watches.
+tags = apple-garmin,android-garmin
+en = Detailed Organic Maps
+
+[garmin_detail_hint]
+comment = Explain the tradeoff of sending the map corridor.
+tags = apple-garmin,android-garmin
+en = Sends offline maps with the route. This can take several minutes. Leave off for faster guidance.
+
+[garmin_device]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Watch
+
+[garmin_check]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Check connection
+
+[garmin_verified]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Watch responded
+
+[garmin_checking]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Waiting for the watch…
+
+[garmin_mode]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Navigation mode
+
+[garmin_profile]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Activity
+
+[garmin_guidance]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Navigation
+
+[garmin_options]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Preferences
+
+[garmin_companion]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Companion
+
+[garmin_hybrid]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Hybrid
+
+[garmin_solo]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Standalone
+
+[garmin_expedition]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Expedition
+
+[garmin_mode0]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin
+en = Uses iPhone location and a simple route line to save battery.
+
+[garmin_mode1]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin
+en = Uses iPhone guidance and the watch map where available. Venu 4 and vívoactive 5 show a route line.
+
+[garmin_mode2]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Uses watch GPS and the saved turns. You can leave your phone behind after the transfer.
+
+[garmin_mode3]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Uses watch GPS and detailed offline maps. Allow extra time for the transfer.
+
+[garmin_walk]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Walking
+
+[garmin_run]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Running
+
+[garmin_bike]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Cycling
+
+[garmin_car]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Driving
+
+[garmin_alerts]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Vibration and alerts
+
+[garmin_buzz]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Vibration
+
+[garmin_strength]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Intensity
+
+[garmin_timing]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Before a turn
+
+[garmin_prepare]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Advance warning
+
+[garmin_early]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = First warning
+
+[garmin_near]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Turn now
+
+[garmin_adaptive]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Adjust for speed
+
+[garmin_timing_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Each alert uses whichever comes first, its distance or estimated time. Turn speed adjustment off for distance only.
+
+[garmin_events]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Route alerts
+
+[garmin_off]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Off route
+
+[garmin_radius]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Deviation distance
+
+[garmin_radius_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin
+en = The distance applies when using watch GPS. With iPhone guidance, the phone detects route changes.
+
+[garmin_finish]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Arrival
+
+[garmin_test]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Try on the watch
+
+[garmin_test1]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Advance warning
+
+[garmin_test2]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Turn left
+
+[garmin_test3]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Turn right
+
+[garmin_test4]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Off route
+
+[garmin_test5]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Arrival
+
+[garmin_test_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Open Organic Maps on the watch and tap a pattern to try it. Tests work even when navigation alerts are muted.
+
+[garmin_appearance]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Display and map
+
+[garmin_display]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Guidance screen
+
+[garmin_names]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Street names
+
+[garmin_display_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Smart shows a junction preview before sharp turns and roundabouts, then returns to the arrow.
+
+[garmin_minimal]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Minimal arrow
+
+[garmin_smart]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Smart
+
+[garmin_large]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Large arrow
+
+[garmin_map]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Map
+
+[garmin_source]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Map source
+
+[garmin_trace]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Route line
+
+[garmin_native]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Watch map
+
+[garmin_source_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin
+en = Watch map uses installed Garmin maps on epix and a route line on Venu 4 and vívoactive 5. Detailed Organic Maps transfers offline maps and may take several minutes. Direction of travel applies to the route line.
+
+[garmin_auto_zoom]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Automatic zoom
+
+[garmin_zoom]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Map scale
+
+[garmin_wide]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Overview
+
+[garmin_normal]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Standard
+
+[garmin_close]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Close up
+
+[garmin_heading]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Travel direction up on route line
+
+[garmin_energy]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = GPS and battery
+
+[garmin_power]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Update frequency
+
+[garmin_eco]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Battery saver
+
+[garmin_balanced]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Balanced
+
+[garmin_frequent]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Frequent
+
+[garmin_fallback]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Use watch GPS if disconnected
+
+[garmin_energy_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin
+en = When enabled, the watch starts GPS after 30 seconds without guidance and switches back when the iPhone returns. Using watch GPS consumes more battery.
+
+[garmin_transfer]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Route transfer
+
+[garmin_auto]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Send when planned
+
+[garmin_launch]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Offer to open watch app
+
+[garmin_launch_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = When automatic sending is off, the route is sent at navigation start. Garmin may ask you to confirm opening the app.
+
+[garmin_pair_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Open Organic Maps on the watch, then choose a device in Garmin Connect. You can configure your preferences before connecting.
+
+[garmin_transfer_hint]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Saving offline switches to Expedition mode and transfers the route, turns and detailed map. Keep both apps open until the transfer finishes.
+
+[garmin_save]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Save with offline maps
+
+[garmin_reset]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Reset preferences
+
+[garmin_build]
+comment = Garmin companion settings on the phone.
+tags = apple-garmin,android-garmin
+en = Plan a route first
+
+[garmin_lead]
+comment = Garmin vibration timing and input units.
+tags = apple-garmin,android-garmin
+en = First warning time
+
+[garmin_final]
+comment = Garmin vibration timing and input units.
+tags = apple-garmin,android-garmin
+en = Turn now time
+
+[garmin_seconds]
+comment = Garmin vibration timing and input units.
+tags = apple-garmin,android-garmin
+en = sec
+
+[garmin_metres]
+comment = Garmin vibration timing and input units.
+tags = apple-garmin,android-garmin
+en = m
+
+[garmin_app_name]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = OM Garmin
+
+[garmin_select]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Select a paired watch
+
+[garmin_connect_hint]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Pair the watch in Garmin Connect, then open Organic Maps on the watch.
+
+[garmin_no_devices]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = No paired watches found. Open Garmin Connect, then try again.
+
+[garmin_service]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Garmin Connect is unavailable. Open it and try again.
+
+[garmin_range]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Allowed range %1$d–%2$d
+
+[garmin_waiting]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Connecting to Garmin Connect…
+
+[garmin_sending_tiles]
+comment = Garmin companion for Android.
+tags = android-garmin
+en = Sending map · %1$d of %2$d
+
+[garmin_android_mode0]
+comment = Garmin companion settings on phone.
+tags = android-garmin
+en = Uses phone location and a simple route line to save battery.
+
+[garmin_android_mode1]
+comment = Garmin companion settings on phone.
+tags = android-garmin
+en = Uses phone guidance and the watch map where available. Venu 4 and vívoactive 5 show a route line.
+
+[garmin_android_source_hint]
+comment = Garmin companion settings on phone.
+tags = android-garmin
+en = Watch map uses installed Garmin maps on epix and a route line on Venu 4 and vívoactive 5. Detailed Organic Maps transfers offline maps and may take several minutes. Direction of travel applies to the route line.
+
+[garmin_android_radius_hint]
+comment = Garmin companion settings on phone.
+tags = android-garmin
+en = The distance applies when using watch GPS. With phone guidance, the phone detects route changes.
+
+[garmin_android_energy_hint]
+comment = Garmin companion settings on phone.
+tags = android-garmin
+en = When enabled, the watch starts GPS after 30 seconds without guidance and switches back when the phone returns. Using watch GPS consumes more battery.
+
+[garmin_stored]
+comment = Confirmed by the watch after saving the route and all requested pages.
+tags = apple-garmin,android-garmin
+en = Saved on watch
+
+[garmin_incomplete]
+comment = Watch could not finish an offline transfer.
+tags = apple-garmin,android-garmin
+en = Could not save the route. Try again without the detailed map.
+
+[garmin_too_complex]
+comment = The route cannot fit the watch without losing navigation accuracy.
+tags = apple-garmin,android-garmin
+en = Route too complex to save on the watch. Shorten it or use phone guidance.
+
+[garmin_cleared]
+comment = The user cleared the watch route. Phone navigation continues.
+tags = apple-garmin,android-garmin
+en = Route cleared on watch
+
+[garmin_action_cancel]
+comment = Cancel a Garmin dialog.
+tags = apple-garmin,android-garmin
+en = Cancel
+
+[garmin_action_save]
+comment = Save a Garmin setting.
+tags = apple-garmin,android-garmin
+en = Save
+
+[garmin_disabled]
+comment = Vibration is off.
+tags = apple-garmin
+en = Off
+
+[garmin_action_ok]
+comment = Confirm a Garmin dialog.
+tags = android-garmin
+en = OK
