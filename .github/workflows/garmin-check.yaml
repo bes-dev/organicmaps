@@ -1,0 +1,63 @@
+name: Garmin companion
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/garmin-check.yaml
+      - android/app/build.gradle
+      - android/sdk/build.gradle
+      - android/sdk/src/main/cpp/CMakeLists.txt
+      - android/sdk/src/**/routing/RoutingController*.java
+      - android/app/src/standard/**
+      - android/app/src/garmin*/**
+      - android/app/src/main/java/app/organicmaps/MwmApplication.java
+      - android/app/src/main/java/app/organicmaps/settings/SettingsPrefsFragment.java
+      - iphone/Maps/**/Garmin*
+      - iphone/Maps/**/MWMGarmin*
+      - iphone/Maps/Core/Routing/garmin_route.hpp
+      - iphone/Maps/Core/Routing/MWMRouter.mm
+      - tools/unix/generate_localizations.sh
+      - android/sdk/src/garmin/**
+      - android/sdk/src/main/cpp/app/organicmaps/sdk/garmin_android.cpp
+      - garmin/**
+      - iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/**
+      - '!**/*.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: garmin-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  companion:
+    runs-on: ubuntu-latest
+    env:
+      JAVA_HOME: /usr/lib/jvm/temurin-21-jdk-amd64
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 200
+      - name: Validate Connect IQ resources
+        run: python3 garmin/check.py
+      - uses: ./.github/actions/setup-gradle
+      - name: Prepare native dependencies
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ninja-build
+          git submodule update --init --recursive --depth 1 --jobs "$(nproc)"
+      - name: Build opt-in Android companion and run its tests
+        working-directory: android
+        run: >-
+          ./gradlew -Parm64 -Pgarmin :app:assembleGoogleRelease
+          :app:testGoogleDebugUnitTest --tests 'app.organicmaps.garmin.*'
+          :sdk:testDebugUnitTest --tests 'app.organicmaps.sdk.routing.*'
+
+  # The runner supplies a licensed SDK, device profiles, a running simulator and a local test key.
+  watch:
+    if: github.event_name == 'workflow_dispatch' && vars.GARMIN_SIMULATOR_RUNNER != ''
+    runs-on: ${{ vars.GARMIN_SIMULATOR_RUNNER }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 garmin/check.py --compile --simulator

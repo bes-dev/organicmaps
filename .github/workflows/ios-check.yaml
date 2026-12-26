@@ -16,6 +16,8 @@ on:
       - data/**
       - libs/**
       # iOS inputs
+      - garmin/bridge/**
+      - garmin/ios/**
       - .github/actions/setup-xcode/**
       - .github/workflows/ios-check.yaml
       - iphone/**
