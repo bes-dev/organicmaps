@@ -1,0 +1,17 @@
+// The regular targets neither resolve nor link a vendor SDK.
+OM_GARMIN = NO
+OM_GARMIN_SDK = $(OMIM_ROOT)/build-garmin/ConnectIQ.xcframework
+OM_GARMIN_SLICE[sdk=iphoneos*] = ios-arm64
+OM_GARMIN_SLICE[sdk=iphonesimulator*] = ios-arm64_x86_64-simulator
+OM_GARMIN_DIR = $(OM_GARMIN_SDK)/$(OM_GARMIN_SLICE)
+OM_GARMIN_EXCLUDE_NO = ConnectIQ.framework
+OM_GARMIN_EXCLUDE_NO[config=Release] = ConnectIQ.framework Garmin.strings
+OM_GARMIN_DEFINE_YES = OM_GARMIN
+OM_GARMIN_FRAMEWORK_YES = "$(OM_GARMIN_DIR)"
+EXCLUDED_SOURCE_FILE_NAMES = $(inherited) $(OM_GARMIN_EXCLUDE_$(OM_GARMIN))
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) $(OM_GARMIN_DEFINE_$(OM_GARMIN))
+GCC_PREPROCESSOR_DEFINITIONS = $(inherited) $(OM_GARMIN_DEFINE_$(OM_GARMIN))
+FRAMEWORK_SEARCH_PATHS = $(inherited) $(OM_GARMIN_FRAMEWORK_$(OM_GARMIN))
+OM_GARMIN_PLIST_NO = OMaps.plist
+OM_GARMIN_PLIST_YES = $(OMIM_ROOT)/build-garmin/OMaps.plist
+INFOPLIST_FILE = $(OM_GARMIN_PLIST_$(OM_GARMIN))

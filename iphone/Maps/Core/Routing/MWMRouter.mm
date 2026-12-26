@@ -3,6 +3,7 @@
 #import "MWMCoreRouterType.h"
 #import "MWMFrameworkListener.h"
 #import "MWMFrameworkObservers.h"
+#import "MWMGarmin.h"
 #import "MWMLocationHelpers.h"
 #import "MWMLocationObserver.h"
 #import "MWMMapViewControlsManager.h"
@@ -586,7 +587,10 @@ static MWMFollowTrackResult OnFollowTrackResult(FollowTrackResult result)
       {
         [[MWMRoutingManager routingManager] startRoute];
         if (rm.IsRoutingFollowing())
+        {
+          [MWMGarmin navigationStarted];
           [self enterTrackNavigation];
+        }
         else if (rm.IsStartingFollowedTrack())
           [[MWMMapViewControlsManager manager] onRouteRebuildKeepingNavigation:NO];
       }
@@ -609,6 +613,7 @@ static MWMFollowTrackResult OnFollowTrackResult(FollowTrackResult result)
       if (p1.isMyPosition && lastLocation)
       {
         [[MWMRoutingManager routingManager] startRoute];
+        [MWMGarmin navigationStarted];
         [[MWMMapViewControlsManager manager] onRouteStart];
       }
       else
@@ -655,6 +660,7 @@ static MWMFollowTrackResult OnFollowTrackResult(FollowTrackResult result)
 
 + (void)doStop:(BOOL)removeRoutePoints
 {
+  [MWMGarmin stopNavigation];
   [self router].resumeFollowingAfterBuild = NO;
   [[MWMRoutingManager routingManager] stopRoutingAndRemoveRoutePoints:removeRoutePoints];
   if (removeRoutePoints)
@@ -670,6 +676,7 @@ static MWMFollowTrackResult OnFollowTrackResult(FollowTrackResult result)
   rm.GetRouteFollowingInfo(info);
   if (!info.IsValid())
     return;
+  [MWMGarmin updateNavigationWithValidTurn:info.m_distToTurn.IsValid()];
   auto navManager = [MWMNavigationDashboardManager sharedManager];
   // The render type: a followed track is presented as its follow profile, never as transit.
   auto const type = [MWMRouter renderType];
@@ -685,12 +692,15 @@ static MWMFollowTrackResult OnFollowTrackResult(FollowTrackResult result)
 {
   if (![MWMCarPlayService shared].isCarPlayRoutingActive)
     [self updateFollowingInfo];
+  else
+    [MWMGarmin updateCarPlayNavigation];
 }
 
 #pragma mark - MWMFrameworkRouteBuilderObserver
 
 - (void)onRouteReady:(BOOL)hasWarnings
 {
+  [MWMGarmin routeReady];
   BOOL const resumeFollowing = self.resumeFollowingAfterBuild;
   self.resumeFollowingAfterBuild = NO;
   auto & rm = GetFramework().GetRoutingManager();

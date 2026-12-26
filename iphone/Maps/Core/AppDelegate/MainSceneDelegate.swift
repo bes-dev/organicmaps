@@ -32,6 +32,7 @@ final class MainSceneDelegate: UIResponder, UIWindowSceneDelegate {
     // map's appearance callbacks, and MapViewController.viewDidAppear handles the pending cold-launch link.
     // In practice the set always holds a single URL: iOS delivers one link per call.
     for context in connectionOptions.urlContexts {
+      if MWMGarmin.handle(context.url, source: context.options.sourceApplication) { continue }
       if context.url.isFileURL {
         _ = DeepLinkHandler.shared.applicationDidOpenUrl(context.url, openInPlace: context.options.openInPlace)
       } else if !CarPlayService.shared.handleOpenCarPlayURL(context.url) {
@@ -76,6 +77,7 @@ final class MainSceneDelegate: UIResponder, UIWindowSceneDelegate {
 
   func scene(_: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
     for context in URLContexts where !CarPlayService.shared.handleOpenCarPlayURL(context.url) {
+      if MWMGarmin.handle(context.url, source: context.options.sourceApplication) { continue }
       _ = DeepLinkHandler.shared.applicationDidOpenUrl(context.url, openInPlace: context.options.openInPlace)
     }
   }

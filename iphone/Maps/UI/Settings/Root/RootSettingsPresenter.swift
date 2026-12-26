@@ -155,7 +155,7 @@ final class RootSettingsPresenter {
   }
 
   private func navigationItems(_ state: RootSettingsState) -> [RootSettingsItemViewModel] {
-    [
+    var items: [RootSettingsItemViewModel] = [
       SettingsItemViewModel(setting: .perspectiveView,
                             kind: .switcher(isOn: state.map3DEnabled, isEnabled: true)),
       SettingsItemViewModel(setting: .autoZoom,
@@ -166,6 +166,12 @@ final class RootSettingsPresenter {
       SettingsItemViewModel(setting: .routingOptions,
                             kind: .link),
     ]
+#if OM_GARMIN || DEBUG
+    if MWMGarmin.available {
+      items.append(SettingsItemViewModel(setting: .garmin, kind: .link))
+    }
+#endif
+    return items
   }
 
   private func networkItems(_ state: RootSettingsState) -> [RootSettingsItemViewModel] {

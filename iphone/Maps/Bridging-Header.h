@@ -25,6 +25,7 @@
 #import "MWMController.h"
 #import "MWMEditorHelper.h"
 #import "MWMFrameworkListener.h"
+#import "MWMGarmin.h"
 #import "MWMKeyboard.h"
 #import "MWMLocationManager.h"
 #import "MWMLocationModeListener.h"

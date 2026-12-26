@@ -6,6 +6,9 @@ enum SettingsScreen {
   case bookmarksTextPlacement
   case appearance
   case voiceInstructions
+#if OM_GARMIN || DEBUG
+  case garmin
+#endif
   case mapTiles
 }
 
@@ -53,10 +56,23 @@ final class SettingsBuilder: NSObject {
       return buildAppearance()
     case .voiceInstructions:
       return buildTTSSettings()
+#if OM_GARMIN || DEBUG
+    case .garmin:
+      return buildGarmin()
+#endif
     case .mapTiles:
       return buildMapTiles()
     }
   }
+
+#if OM_GARMIN || DEBUG
+  @nonobjc static func buildGarmin(panel: GarminSetting? = nil) -> GarminSettingsViewController {
+    let viewController = GarminSettingsViewController()
+    let interactor = GarminSettingsInteractor(view: viewController, panel: panel, service: MWMGarmin.shared)
+    viewController.configure(interactor: interactor)
+    return viewController
+  }
+#endif
 
   static func buildMapTiles() -> UIViewController {
     let viewController = MapTilesSettingsViewController()

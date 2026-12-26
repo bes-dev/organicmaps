@@ -177,6 +177,10 @@ final class RootSettingsInteractor {
          .voiceInstructions,
          .routingOptions:
       break
+#if OM_GARMIN || DEBUG
+    case .garmin:
+      break
+#endif
     }
   }
 

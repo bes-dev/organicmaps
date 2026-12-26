@@ -26,6 +26,9 @@ enum RootSettings: String, Hashable {
   case perspectiveView
   case autoZoom
   case voiceInstructions
+#if OM_GARMIN || DEBUG
+  case garmin
+#endif
   case routingOptions
   case searchHistory
 }
@@ -71,6 +74,9 @@ extension RootSettings {
     case .perspectiveView: return L("pref_map_3d_title")
     case .autoZoom: return L("pref_map_auto_zoom")
     case .voiceInstructions: return L("pref_tts_enable_title")
+#if OM_GARMIN || DEBUG
+    case .garmin: return garminString("garmin_title")
+#endif
     case .routingOptions: return L("driving_options_title")
     case .searchHistory: return L("search_history_title")
     }
@@ -87,6 +93,9 @@ extension RootSettings {
     case .bookmarksTextPlacement: return .bookmarksTextPlacement
     case .appearance: return .appearance
     case .voiceInstructions: return .voiceInstructions
+#if OM_GARMIN || DEBUG
+    case .garmin: return .garmin
+#endif
     case .mapTiles: return .mapTiles
     case .routingOptions,
          .zoomButtons,
