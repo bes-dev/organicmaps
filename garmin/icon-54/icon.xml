@@ -1,0 +1,3 @@
+<resources>
+  <bitmap id="Icon" filename="../resources/icon.svg" scaleX="54" scaleY="54"/>
+</resources>

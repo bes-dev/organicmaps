@@ -1,0 +1,2 @@
+# The simulator has no iOS companion. Avoid prompting for the optional Android bridge.
+base.excludeAnnotations = phoneTransport

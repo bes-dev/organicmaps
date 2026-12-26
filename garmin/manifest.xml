@@ -1,0 +1,16 @@
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+  <iq:application entry="OrganicMaps" id="d952f977764946fc8de469ad23ce4ed9" launcherIcon="@Drawables.Icon"
+                  minApiLevel="4.1.0" name="@Strings.Name" type="watch-app" version="0.7.0">
+    <iq:products>
+      <iq:product id="epix2pro42mm"/>
+      <iq:product id="venu441mm"/>
+      <iq:product id="venu445mm"/>
+      <iq:product id="vivoactive5"/>
+    </iq:products>
+    <iq:permissions>
+      <iq:uses-permission id="Communications"/>
+      <iq:uses-permission id="Positioning"/>
+    </iq:permissions>
+    <iq:languages><iq:language>eng</iq:language></iq:languages>
+  </iq:application>
+</iq:manifest>

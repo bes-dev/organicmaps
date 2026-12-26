@@ -1,0 +1,10 @@
+project.manifest = manifest.xml
+base.sourcePath = source
+epix2pro42mm.sourcePath = source;epix
+venu441mm.sourcePath = source;venu
+venu445mm.sourcePath = source;venu
+base.excludeAnnotations = localSimulation
+vivoactive5.sourcePath = source;venu
+venu441mm.resourcePath = $(venu441mm.resourcePath);icon-54
+venu445mm.resourcePath = $(venu445mm.resourcePath);icon-65
+vivoactive5.resourcePath = $(vivoactive5.resourcePath);icon-56

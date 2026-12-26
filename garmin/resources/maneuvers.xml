@@ -1,0 +1,24 @@
+<resources>
+  <bitmap id="Straight2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/straight.imageset/straight@2x.png"/>
+  <bitmap id="Straight3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/straight.imageset/straight@3x.png"/>
+  <bitmap id="SlightLeft2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/slight_left.imageset/slight_left@2x.png"/>
+  <bitmap id="SlightLeft3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/slight_left.imageset/slight_left@3x.png"/>
+  <bitmap id="SlightRight2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/slight_right.imageset/slight_right@2x.png"/>
+  <bitmap id="SlightRight3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/slight_right.imageset/slight_right@3x.png"/>
+  <bitmap id="SimpleLeft2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/simple_left.imageset/simple_left@2x.png"/>
+  <bitmap id="SimpleLeft3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/simple_left.imageset/simple_left@3x.png"/>
+  <bitmap id="SimpleRight2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/simple_right.imageset/simple_right@2x.png"/>
+  <bitmap id="SimpleRight3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/simple_right.imageset/simple_right@3x.png"/>
+  <bitmap id="SharpLeft2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/sharp_left.imageset/sharp_left@2x.png"/>
+  <bitmap id="SharpLeft3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/sharp_left.imageset/sharp_left@3x.png"/>
+  <bitmap id="SharpRight2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/sharp_right.imageset/sharp_right@2x.png"/>
+  <bitmap id="SharpRight3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/sharp_right.imageset/sharp_right@3x.png"/>
+  <bitmap id="UturnLeft2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/uturn_left.imageset/uturn_left@2x.png"/>
+  <bitmap id="UturnLeft3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/uturn_left.imageset/uturn_left@3x.png"/>
+  <bitmap id="UturnRight2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/uturn_right.imageset/uturn_right@2x.png"/>
+  <bitmap id="UturnRight3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/uturn_right.imageset/uturn_right@3x.png"/>
+  <bitmap id="Round2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/round.imageset/round@2x.png"/>
+  <bitmap id="Round3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/round.imageset/round@3x.png"/>
+  <bitmap id="FinishPoint2" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/finish_point.imageset/finish_point@2x.png"/>
+  <bitmap id="FinishPoint3" filename="../../iphone/Maps/Resources/Images.xcassets/NavigationDashboard/Turn/finish_point.imageset/finish_point@3x.png"/>
+</resources>
