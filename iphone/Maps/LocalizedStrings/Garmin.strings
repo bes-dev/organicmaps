@@ -1,0 +1,316 @@
+
+
+/********** gps strings **********/
+
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_title" = "Garmin";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_connect" = "Select one watch in Garmin Connect.";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_choose" = "Choose watch";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_select_one" = "Choose only one watch and try again.";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_ready" = "Connected";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_sending" = "Sending route and map…";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_sent" = "Route sent";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_offline" = "Watch disconnected";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_retry" = "Open Organic Maps on the watch and send the route again.";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_resend" = "Send current route";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_disconnect" = "Disconnect watch";
+
+/* Garmin watch navigation settings on the phone. */
+"garmin_help" = "After you select a watch, Organic Maps automatically sends each new route. During navigation it also sends your position and directions. Open Organic Maps on the watch before building a route. Hold UP or touch and hold the guidance screen to open Settings and select Watch GPS. Disconnecting stops sharing and leaves the last route on the watch.";
+
+/* Garmin watch navigation settings on the phone. */
+"NSBluetoothAlwaysUsageDescription" = "Send routes and navigation guidance to your Garmin watch.";
+
+/* Garmin watch navigation settings on the phone. */
+"NSBluetoothPeripheralUsageDescription" = "Send routes and navigation guidance to your Garmin watch.";
+
+/* Confirm sharing navigation with the selected Garmin watch. */
+"garmin_pair" = "Connect watch";
+
+/* Status during Garmin route transfer without map data. */
+"garmin_sending_route" = "Sending route…";
+
+/* Optional offline map transfer for Garmin watches. */
+"garmin_detail" = "Detailed Organic Maps";
+
+/* Explain the tradeoff of sending the map corridor. */
+"garmin_detail_hint" = "Sends offline maps with the route. This can take several minutes. Leave off for faster guidance.";
+
+/* Garmin companion settings on the phone. */
+"garmin_device" = "Watch";
+
+/* Garmin companion settings on the phone. */
+"garmin_check" = "Check connection";
+
+/* Garmin companion settings on the phone. */
+"garmin_verified" = "Watch responded";
+
+/* Garmin companion settings on the phone. */
+"garmin_checking" = "Waiting for the watch…";
+
+/* Garmin companion settings on the phone. */
+"garmin_mode" = "Navigation mode";
+
+/* Garmin companion settings on the phone. */
+"garmin_profile" = "Activity";
+
+/* Garmin companion settings on the phone. */
+"garmin_guidance" = "Navigation";
+
+/* Garmin companion settings on the phone. */
+"garmin_options" = "Preferences";
+
+/* Garmin companion settings on the phone. */
+"garmin_companion" = "Companion";
+
+/* Garmin companion settings on the phone. */
+"garmin_hybrid" = "Hybrid";
+
+/* Garmin companion settings on the phone. */
+"garmin_solo" = "Standalone";
+
+/* Garmin companion settings on the phone. */
+"garmin_expedition" = "Expedition";
+
+/* Garmin companion settings on the phone. */
+"garmin_mode0" = "Uses iPhone location and a simple route line to save battery.";
+
+/* Garmin companion settings on the phone. */
+"garmin_mode1" = "Uses iPhone guidance and the watch map where available. Venu 4 and vívoactive 5 show a route line.";
+
+/* Garmin companion settings on the phone. */
+"garmin_mode2" = "Uses watch GPS and the saved turns. You can leave your phone behind after the transfer.";
+
+/* Garmin companion settings on the phone. */
+"garmin_mode3" = "Uses watch GPS and detailed offline maps. Allow extra time for the transfer.";
+
+/* Garmin companion settings on the phone. */
+"garmin_walk" = "Walking";
+
+/* Garmin companion settings on the phone. */
+"garmin_run" = "Running";
+
+/* Garmin companion settings on the phone. */
+"garmin_bike" = "Cycling";
+
+/* Garmin companion settings on the phone. */
+"garmin_car" = "Driving";
+
+/* Garmin companion settings on the phone. */
+"garmin_alerts" = "Vibration and alerts";
+
+/* Garmin companion settings on the phone. */
+"garmin_buzz" = "Vibration";
+
+/* Garmin companion settings on the phone. */
+"garmin_strength" = "Intensity";
+
+/* Garmin companion settings on the phone. */
+"garmin_timing" = "Before a turn";
+
+/* Garmin companion settings on the phone. */
+"garmin_prepare" = "Advance warning";
+
+/* Garmin companion settings on the phone. */
+"garmin_early" = "First warning";
+
+/* Garmin companion settings on the phone. */
+"garmin_near" = "Turn now";
+
+/* Garmin companion settings on the phone. */
+"garmin_adaptive" = "Adjust for speed";
+
+/* Garmin companion settings on the phone. */
+"garmin_timing_hint" = "Each alert uses whichever comes first, its distance or estimated time. Turn speed adjustment off for distance only.";
+
+/* Garmin companion settings on the phone. */
+"garmin_events" = "Route alerts";
+
+/* Garmin companion settings on the phone. */
+"garmin_off" = "Off route";
+
+/* Garmin companion settings on the phone. */
+"garmin_radius" = "Deviation distance";
+
+/* Garmin companion settings on the phone. */
+"garmin_radius_hint" = "The distance applies when using watch GPS. With iPhone guidance, the phone detects route changes.";
+
+/* Garmin companion settings on the phone. */
+"garmin_finish" = "Arrival";
+
+/* Garmin companion settings on the phone. */
+"garmin_test" = "Try on the watch";
+
+/* Garmin companion settings on the phone. */
+"garmin_test1" = "Advance warning";
+
+/* Garmin companion settings on the phone. */
+"garmin_test2" = "Turn left";
+
+/* Garmin companion settings on the phone. */
+"garmin_test3" = "Turn right";
+
+/* Garmin companion settings on the phone. */
+"garmin_test4" = "Off route";
+
+/* Garmin companion settings on the phone. */
+"garmin_test5" = "Arrival";
+
+/* Garmin companion settings on the phone. */
+"garmin_test_hint" = "Open Organic Maps on the watch and tap a pattern to try it. Tests work even when navigation alerts are muted.";
+
+/* Garmin companion settings on the phone. */
+"garmin_appearance" = "Display and map";
+
+/* Garmin companion settings on the phone. */
+"garmin_display" = "Guidance screen";
+
+/* Garmin companion settings on the phone. */
+"garmin_names" = "Street names";
+
+/* Garmin companion settings on the phone. */
+"garmin_display_hint" = "Smart shows a junction preview before sharp turns and roundabouts, then returns to the arrow.";
+
+/* Garmin companion settings on the phone. */
+"garmin_minimal" = "Minimal arrow";
+
+/* Garmin companion settings on the phone. */
+"garmin_smart" = "Smart";
+
+/* Garmin companion settings on the phone. */
+"garmin_large" = "Large arrow";
+
+/* Garmin companion settings on the phone. */
+"garmin_map" = "Map";
+
+/* Garmin companion settings on the phone. */
+"garmin_source" = "Map source";
+
+/* Garmin companion settings on the phone. */
+"garmin_trace" = "Route line";
+
+/* Garmin companion settings on the phone. */
+"garmin_native" = "Watch map";
+
+/* Garmin companion settings on the phone. */
+"garmin_source_hint" = "Watch map uses installed Garmin maps on epix and a route line on Venu 4 and vívoactive 5. Detailed Organic Maps transfers offline maps and may take several minutes. Direction of travel applies to the route line.";
+
+/* Garmin companion settings on the phone. */
+"garmin_auto_zoom" = "Automatic zoom";
+
+/* Garmin companion settings on the phone. */
+"garmin_zoom" = "Map scale";
+
+/* Garmin companion settings on the phone. */
+"garmin_wide" = "Overview";
+
+/* Garmin companion settings on the phone. */
+"garmin_normal" = "Standard";
+
+/* Garmin companion settings on the phone. */
+"garmin_close" = "Close up";
+
+/* Garmin companion settings on the phone. */
+"garmin_heading" = "Travel direction up on route line";
+
+/* Garmin companion settings on the phone. */
+"garmin_energy" = "GPS and battery";
+
+/* Garmin companion settings on the phone. */
+"garmin_power" = "Update frequency";
+
+/* Garmin companion settings on the phone. */
+"garmin_eco" = "Battery saver";
+
+/* Garmin companion settings on the phone. */
+"garmin_balanced" = "Balanced";
+
+/* Garmin companion settings on the phone. */
+"garmin_frequent" = "Frequent";
+
+/* Garmin companion settings on the phone. */
+"garmin_fallback" = "Use watch GPS if disconnected";
+
+/* Garmin companion settings on the phone. */
+"garmin_energy_hint" = "When enabled, the watch starts GPS after 30 seconds without guidance and switches back when the iPhone returns. Using watch GPS consumes more battery.";
+
+/* Garmin companion settings on the phone. */
+"garmin_transfer" = "Route transfer";
+
+/* Garmin companion settings on the phone. */
+"garmin_auto" = "Send when planned";
+
+/* Garmin companion settings on the phone. */
+"garmin_launch" = "Offer to open watch app";
+
+/* Garmin companion settings on the phone. */
+"garmin_launch_hint" = "When automatic sending is off, the route is sent at navigation start. Garmin may ask you to confirm opening the app.";
+
+/* Garmin companion settings on the phone. */
+"garmin_pair_hint" = "Open Organic Maps on the watch, then choose a device in Garmin Connect. You can configure your preferences before connecting.";
+
+/* Garmin companion settings on the phone. */
+"garmin_transfer_hint" = "Saving offline switches to Expedition mode and transfers the route, turns and detailed map. Keep both apps open until the transfer finishes.";
+
+/* Garmin companion settings on the phone. */
+"garmin_save" = "Save with offline maps";
+
+/* Garmin companion settings on the phone. */
+"garmin_reset" = "Reset preferences";
+
+/* Garmin companion settings on the phone. */
+"garmin_build" = "Plan a route first";
+
+/* Garmin vibration timing and input units. */
+"garmin_lead" = "First warning time";
+
+/* Garmin vibration timing and input units. */
+"garmin_final" = "Turn now time";
+
+/* Garmin vibration timing and input units. */
+"garmin_seconds" = "sec";
+
+/* Garmin vibration timing and input units. */
+"garmin_metres" = "m";
+
+/* Confirmed by the watch after saving the route and all requested pages. */
+"garmin_stored" = "Saved on watch";
+
+/* Watch could not finish an offline transfer. */
+"garmin_incomplete" = "Could not save the route. Try again without the detailed map.";
+
+/* The route cannot fit the watch without losing navigation accuracy. */
+"garmin_too_complex" = "Route too complex to save on the watch. Shorten it or use phone guidance.";
+
+/* The user cleared the watch route. Phone navigation continues. */
+"garmin_cleared" = "Route cleared on watch";
+
+/* Cancel a Garmin dialog. */
+"garmin_action_cancel" = "Cancel";
+
+/* Save a Garmin setting. */
+"garmin_action_save" = "Save";
+
+/* Vibration is off. */
+"garmin_disabled" = "Off";

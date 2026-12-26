@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- SECTION: gps strings -->
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_title">Garmin</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_connect">Select one watch in Garmin Connect.</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_choose">Choose watch</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_select_one">Choose only one watch and try again.</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_ready">Connected</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_sending">Sending route and map…</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_sent">Route sent</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_offline">Watch disconnected</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_retry">Open Organic Maps on the watch and send the route again.</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_resend">Send current route</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_disconnect">Disconnect watch</string>
+    <!-- Garmin watch navigation settings on the phone. -->
+    <string name="garmin_help">After you select a watch, Organic Maps automatically sends each new route. During navigation it also sends your position and directions. Open Organic Maps on the watch before building a route. Hold UP or touch and hold the guidance screen to open Settings and select Watch GPS. Disconnecting stops sharing and leaves the last route on the watch.</string>
+    <!-- Confirm sharing navigation with the selected Garmin watch. -->
+    <string name="garmin_pair">Connect watch</string>
+    <!-- Status during Garmin route transfer without map data. -->
+    <string name="garmin_sending_route">Sending route…</string>
+    <!-- Optional offline map transfer for Garmin watches. -->
+    <string name="garmin_detail">Detailed Organic Maps</string>
+    <!-- Explain the tradeoff of sending the map corridor. -->
+    <string name="garmin_detail_hint">Sends offline maps with the route. This can take several minutes. Leave off for faster guidance.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_device">Watch</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_check">Check connection</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_verified">Watch responded</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_checking">Waiting for the watch…</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_mode">Navigation mode</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_profile">Activity</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_guidance">Navigation</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_options">Preferences</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_companion">Companion</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_hybrid">Hybrid</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_solo">Standalone</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_expedition">Expedition</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_mode2">Uses watch GPS and the saved turns. You can leave your phone behind after the transfer.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_mode3">Uses watch GPS and detailed offline maps. Allow extra time for the transfer.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_walk">Walking</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_run">Running</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_bike">Cycling</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_car">Driving</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_alerts">Vibration and alerts</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_buzz">Vibration</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_strength">Intensity</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_timing">Before a turn</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_prepare">Advance warning</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_early">First warning</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_near">Turn now</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_adaptive">Adjust for speed</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_timing_hint">Each alert uses whichever comes first, its distance or estimated time. Turn speed adjustment off for distance only.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_events">Route alerts</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_off">Off route</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_radius">Deviation distance</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_finish">Arrival</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test">Try on the watch</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test1">Advance warning</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test2">Turn left</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test3">Turn right</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test4">Off route</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test5">Arrival</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_test_hint">Open Organic Maps on the watch and tap a pattern to try it. Tests work even when navigation alerts are muted.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_appearance">Display and map</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_display">Guidance screen</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_names">Street names</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_display_hint">Smart shows a junction preview before sharp turns and roundabouts, then returns to the arrow.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_minimal">Minimal arrow</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_smart">Smart</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_large">Large arrow</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_map">Map</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_source">Map source</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_trace">Route line</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_native">Watch map</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_auto_zoom">Automatic zoom</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_zoom">Map scale</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_wide">Overview</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_normal">Standard</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_close">Close up</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_heading">Travel direction up on route line</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_energy">GPS and battery</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_power">Update frequency</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_eco">Battery saver</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_balanced">Balanced</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_frequent">Frequent</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_fallback">Use watch GPS if disconnected</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_transfer">Route transfer</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_auto">Send when planned</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_launch">Offer to open watch app</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_launch_hint">When automatic sending is off, the route is sent at navigation start. Garmin may ask you to confirm opening the app.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_pair_hint">Open Organic Maps on the watch, then choose a device in Garmin Connect. You can configure your preferences before connecting.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_transfer_hint">Saving offline switches to Expedition mode and transfers the route, turns and detailed map. Keep both apps open until the transfer finishes.</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_save">Save with offline maps</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_reset">Reset preferences</string>
+    <!-- Garmin companion settings on the phone. -->
+    <string name="garmin_build">Plan a route first</string>
+    <!-- Garmin vibration timing and input units. -->
+    <string name="garmin_lead">First warning time</string>
+    <!-- Garmin vibration timing and input units. -->
+    <string name="garmin_final">Turn now time</string>
+    <!-- Garmin vibration timing and input units. -->
+    <string name="garmin_seconds">sec</string>
+    <!-- Garmin vibration timing and input units. -->
+    <string name="garmin_metres">m</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_app_name">OM Garmin</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_select">Select a paired watch</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_connect_hint">Pair the watch in Garmin Connect, then open Organic Maps on the watch.</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_no_devices">No paired watches found. Open Garmin Connect, then try again.</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_service">Garmin Connect is unavailable. Open it and try again.</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_range">Allowed range %1$d–%2$d</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_waiting">Connecting to Garmin Connect…</string>
+    <!-- Garmin companion for Android. -->
+    <string name="garmin_sending_tiles">Sending map · %1$d of %2$d</string>
+    <!-- Garmin companion settings on phone. -->
+    <string name="garmin_android_mode0">Uses phone location and a simple route line to save battery.</string>
+    <!-- Garmin companion settings on phone. -->
+    <string name="garmin_android_mode1">Uses phone guidance and the watch map where available. Venu 4 and vívoactive 5 show a route line.</string>
+    <!-- Garmin companion settings on phone. -->
+    <string name="garmin_android_source_hint">Watch map uses installed Garmin maps on epix and a route line on Venu 4 and vívoactive 5. Detailed Organic Maps transfers offline maps and may take several minutes. Direction of travel applies to the route line.</string>
+    <!-- Garmin companion settings on phone. -->
+    <string name="garmin_android_radius_hint">The distance applies when using watch GPS. With phone guidance, the phone detects route changes.</string>
+    <!-- Garmin companion settings on phone. -->
+    <string name="garmin_android_energy_hint">When enabled, the watch starts GPS after 30 seconds without guidance and switches back when the phone returns. Using watch GPS consumes more battery.</string>
+    <!-- Confirmed by the watch after saving the route and all requested pages. -->
+    <string name="garmin_stored">Saved on watch</string>
+    <!-- Watch could not finish an offline transfer. -->
+    <string name="garmin_incomplete">Could not save the route. Try again without the detailed map.</string>
+    <!-- The route cannot fit the watch without losing navigation accuracy. -->
+    <string name="garmin_too_complex">Route too complex to save on the watch. Shorten it or use phone guidance.</string>
+    <!-- The user cleared the watch route. Phone navigation continues. -->
+    <string name="garmin_cleared">Route cleared on watch</string>
+    <!-- Cancel a Garmin dialog. -->
+    <string name="garmin_action_cancel">Cancel</string>
+    <!-- Save a Garmin setting. -->
+    <string name="garmin_action_save">Save</string>
+    <!-- Confirm a Garmin dialog. -->
+    <string name="garmin_action_ok">OK</string>
+</resources>
