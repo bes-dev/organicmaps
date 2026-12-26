@@ -49,6 +49,14 @@ public class SettingsPrefsFragment extends BaseXmlSettingsFragment implements La
   }
 
   @Override
+  public void onCreatePreferences(@Nullable Bundle state, @Nullable String root)
+  {
+    super.onCreatePreferences(state, root);
+    if (root == null)
+      app.organicmaps.garmin.GarminBridge.addSettings(getPreference(getString(R.string.pref_navigation)));
+  }
+
+  @Override
   public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState)
   {
     super.onViewCreated(view, savedInstanceState);

@@ -1,0 +1,2 @@
+-keep class com.garmin.android.connectiq.** { *; }
+-keep class app.organicmaps.settings.GarminSettingsFragment { public <init>(); }

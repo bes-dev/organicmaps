@@ -143,6 +143,7 @@ public class MwmApplication extends Application implements Application.ActivityL
 
     DownloaderNotifier.createNotificationChannel(this);
     initNavigationService();
+    app.organicmaps.garmin.GarminBridge.init(this);
     // Mirror navigation start/stop to a paired Wear OS device from the routing state owner, so every
     // trigger is covered (phone UI, Android Auto, notification stop). No-op unless the Google Wear
     // bridge is present; the initial publish corrects stale state left by a force-killed session.

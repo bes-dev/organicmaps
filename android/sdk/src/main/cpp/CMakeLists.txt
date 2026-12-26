@@ -92,6 +92,11 @@ set(SRC
 
 omim_add_library(${PROJECT_NAME} SHARED ${SRC})
 
+if (OM_GARMIN)
+  target_sources(${PROJECT_NAME} PRIVATE app/organicmaps/sdk/garmin_android.cpp)
+  target_include_directories(${PROJECT_NAME} PRIVATE "${CMAKE_SOURCE_DIR}/garmin/bridge")
+endif()
+
 target_include_directories(${PROJECT_NAME} PRIVATE .)
 
 target_link_libraries(${PROJECT_NAME} PRIVATE

@@ -1,5 +1,6 @@
 // Detect flavors from the task name.
 def taskName = getGradle().getStartParameter().getTaskRequests().toString().toLowerCase()
+def garminBuild = project.hasProperty('garmin')
 def isFdroid = taskName.contains('fdroid')
 def isBeta = taskName.contains('beta')
 
@@ -67,7 +68,7 @@ android {
     versionName = rootProject.ext.versionName
     println('Version: ' + versionName)
     println('VersionCode: ' + versionCode)
-    applicationId rootProject.ext.appId
+    applicationId rootProject.ext.appId + (garminBuild ? '.garmin' : '')
     buildConfigField 'String', 'SUPPORT_MAIL', '"android@organicmaps.app"'
     testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     // Should be customized in flavors.
@@ -77,6 +78,12 @@ android {
     base.archivesName = rootProject.name.replaceAll('\\s', '') + '-' + defaultConfig.versionCode
 
     ndk.debugSymbolLevel = 'full'
+  }
+
+  sourceSets.main.java.srcDir(garminBuild ? 'src/garmin/java' : 'src/standard/java')
+  if (garminBuild) {
+    sourceSets.main.res.srcDir('src/garmin/res')
+    sourceSets.test.java.srcDir('src/garminTest/java')
   }
 
   flavorDimensions += 'default'
@@ -146,6 +153,10 @@ android {
     }
 
     release {
+      if (garminBuild) {
+        signingConfig = null
+        proguardFiles 'src/garmin/consumer-rules.pro'
+      }
       minifyEnabled true
       shrinkResources = true
       // Includes the default ProGuard rules files that are packaged with the Android Gradle plugin.
@@ -221,6 +232,8 @@ afterEvaluate {
 }
 
 dependencies {
+  if (garminBuild)
+    implementation 'com.garmin.connectiq:ciq-companion-app-sdk:2.4.0@aar'
   implementation project(':libs:api')
   implementation project(':libs:branding')
   implementation project(':libs:downloader')
@@ -307,17 +320,18 @@ def allowedPermissions = [
     // comes from androidx.work:work-runtime:2.10.5
     "name='android.permission.RECEIVE_BOOT_COMPLETED'",
     // comes from androidx.core:core:1.17.0
-    // Regex to allow it for the following app packages:
-    // app.organicmaps
-    // app.organicmaps.(debug|beta|profileable)
-    // app.organicmaps.web
-    // app.organicmaps.web.(debug|beta|profileable)
-    ~/name='app\.organicmaps(\.web)?(\.debug|\.beta|\.profileable)?\.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'/
+    // AndroidX derives this permission from the installed application ID.
+    garminBuild ? ~/name='app\.organicmaps\.garmin(\.web)?(\.debug|\.beta|\.profileable)?\.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'/ :
+                  ~/name='app\.organicmaps(\.web)?(\.debug|\.beta|\.profileable)?\.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'/
 ]
 registerCheckApkPermissionsTasks(project, allowedPermissions)
 
 
 androidComponents {
+  if (garminBuild) {
+    // The F-Droid distribution must stay independent of the Connect IQ binary SDK.
+    beforeVariants(selector().withFlavor(new kotlin.Pair("default", "fdroid"))) { it.enable = false }
+  }
   def adb = sdkComponents.adb
 
   // Keep debug symbols in local debug builds for native debugging.
