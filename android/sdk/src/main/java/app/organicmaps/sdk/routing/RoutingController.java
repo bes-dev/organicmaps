@@ -129,6 +129,12 @@ public class RoutingController
   public interface NavigationStateListener
   {
     void onNavigationStateChanged(boolean active);
+
+    /** A new route or reroute is available, even when no UI host is attached. */
+    default void onRouteBuilt() {}
+
+    /** Planning or navigation was cancelled and the current route is no longer available. */
+    default void onRouteCleared() {}
   }
 
   private static final RoutingController sInstance = new RoutingController();
@@ -219,6 +225,8 @@ public class RoutingController
       mCachedTransitRouteInfo = Framework.nativeGetTransitRouteInfo();
     setBuildState(BuildState.BUILT);
     mLastBuildProgress = 100;
+    for (final NavigationStateListener listener : mNavigationStateListeners)
+      listener.onRouteBuilt();
     if (mContainer != null)
       mContainer.onBuiltRoute();
   }
@@ -360,7 +368,13 @@ public class RoutingController
   private void setBuildState(BuildState newState)
   {
     Logger.d(TAG, "[B] State: " + mState + ", BuildState: " + mBuildState + " -> " + newState);
+    final boolean cleared = newState == BuildState.NONE && mBuildState != BuildState.NONE;
     mBuildState = newState;
+    if (cleared)
+    {
+      for (final NavigationStateListener listener : mNavigationStateListeners)
+        listener.onRouteCleared();
+    }
 
     // Track previews have no route marks; disabling following would prevent Start.
     if (mBuildState == BuildState.BUILT && !isFollowingTrack())

@@ -157,6 +157,32 @@ public class RoutingControllerTrackPreviewTest
   }
 
   @Test
+  public void processObserverSeesEveryBuildWhileUiIsDetached() throws ReflectiveOperationException
+  {
+    try (MockedStatic<Router> router = mockStatic(Router.class))
+    {
+      router.when(Router::getRender).thenReturn(Router.Pedestrian);
+      final StartController controller = new StartController();
+      final RoutingController.NavigationStateListener listener = mock(RoutingController.NavigationStateListener.class);
+      final RoutingController.Container host = mock(RoutingController.Container.class);
+      controller.addNavigationStateListener(listener);
+      controller.attach(host);
+      controller.detach(host);
+      controller.getRoutingListenerForTesting().onRoutingEvent(ResultCodes.NO_ERROR, null);
+      controller.getRoutingListenerForTesting().onRoutingEvent(ResultCodes.HAS_WARNINGS, null);
+      controller.getRoutingListenerForTesting().onRoutingEvent(ResultCodes.CANCELLED, null);
+      controller.getRoutingListenerForTesting().onRoutingEvent(ResultCodes.CANCELLED, null);
+      controller.removeNavigationStateListener(listener);
+      controller.getRoutingListenerForTesting().onRoutingEvent(ResultCodes.NO_ERROR, null);
+      controller.attach(host);
+      controller.restore();
+      verify(listener, times(2)).onRouteBuilt();
+      verify(listener, times(1)).onRouteCleared();
+      verify(host, never()).onBuiltRoute();
+    }
+  }
+
+  @Test
   public void pendingTrackStartEntersNavigationWhileTheHostIsStopped() throws ReflectiveOperationException
   {
     try (MockedStatic<Router> router = mockStatic(Router.class))
